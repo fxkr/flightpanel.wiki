@@ -44,7 +44,7 @@ Changes from previous rev:
 
 # Rotary encoder breakout boards
 
-* Rev 1:
+## Rev 1
 
 State: manufactured & tested
 
