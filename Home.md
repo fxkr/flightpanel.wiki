@@ -1,8 +1,21 @@
-Hardware & firmware for a USB button panel for flight simulation computer games.
+# flightpanel
+
+Hardware and firmware for a USB input device for flight simulation computer games.
 
 # System overview
 
-<img src="https://user-images.githubusercontent.com/389616/210292003-4db48642-12db-4c87-af58-cd0d8d1b6785.png" width="640">
+```
+                                                         up to 96x
+┌──────────┐   ┌─────────────────┐   ┌──────────────────┐  ┌──────┐
+│          │   │                 │   │                  ├──┤Button│
+│          │USB│ Microcontroller │I2C│    Up to ~8      │  └──────┘
+│ Computer ├───┤                 ├───┤ GPIO controllers │up to ~8x  up to 56x
+│          │   │   Atmega32u4    │   │   PCA9575PW2     │  ┌──────┐  ┌──────┐
+│          │   │                 │   │                  ├──┤Matrix├──┤Button│
+└──────────┘   └─────────────────┘   └──────────────────┘  └──────┘  └──────┘
+ standard       standard PCB,         custom PCB           custom PCB
+ drivers        custom firmware
+```
 
 Microcontroller:
 
