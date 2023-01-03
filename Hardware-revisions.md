@@ -12,7 +12,7 @@ Errata:
 * I2C pull-up should be removed – having a pull-up on the expander board means the effective/total value gets lower as more boards are connected to the bus. This leads to a stuck I2C bus, and that leads to USB resets. There’s more analysis in another section, but the short version is: there should be a single pull-up on the bus, not one per expander board.
 * consider using higher line resistances on the I/O pins. The current ones are calculated to be just below the maximum allowable current. However, need to calculate that the drive strength is still enough to pull the voltage low enough (taking into account the integrated pull-ups).
 * dupont plugs are somwhat flimsy. It’s the only cheap, compact, easily detachable option, but maybe at least the I2C lines could’ve profited from an actual plug? Dupont is also difficult to get in just the right length. Maybe a screwless terminal block would’ve been nicer? But much less compact. Terminal blocks are more expensive, but the dupont cables turned out to be pretty expensive as well, so.
-* wrong wiring pattern for I2C. Should have used SDA/VCC/GND/SCL to separate SDA and SCL (reference: “Wiring pattern of the bus lines” section in NXP’s UM10204, I2C-bus specification and user manual)
+* wrong wiring pattern for I2C. Should have used SDA/VCC/GND/SCL to separate SDA and SCL to reduce direct crosstalk (reference: “Wiring pattern of the bus lines” section in NXP’s UM10204, I2C-bus specification and user manual)
 
 What went right:
 
