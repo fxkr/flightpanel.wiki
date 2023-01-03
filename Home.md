@@ -7,3 +7,7 @@ Hardware & firmware for a USB button panel for flight simulation computer games.
 GPIO controller:
 
 * Schematic: [controller-rev1-final-sch.pdf](https://github.com/fxkr/flightpanel/blob/main/hardware/controller-rev1/controller-rev1-final-sch.pdf)
+
+Button panel:
+
+* Schematic: [button-panel-rev2-final-sch.pdf](https://github.com/fxkr/flightpanel/blob/main/hardware/button-panel-rev2/button-panel-rev2-final-sch.pdf)
