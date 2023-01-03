@@ -1,0 +1,1 @@
+It depends. 64 is a reasonably safe choice for wide compatibility.
